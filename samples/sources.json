@@ -1,0 +1,27 @@
+[
+  {
+    "motif": "Kawung",
+    "file": "baru_0006,kawung.jpg",
+    "sha256": "9bc2736143b00b62d5f7c85c33c82286553953fd34cc01717774d7e6d8f6c4f8"
+  },
+  {
+    "motif": "Megamendung",
+    "file": "Baru_0006,megamendung.jpg",
+    "sha256": "50d889425cd71b92328da95af3c77f0291d86dfbf94ea4d5d0c8af547484753b"
+  },
+  {
+    "motif": "Parang",
+    "file": "baru_0004,parang.jpg",
+    "sha256": "31048523f6ace3cb80ae5dc9bb2c2278fb38ffbcb1036d9891e9b424e180674b"
+  },
+  {
+    "motif": "Sekarjagad",
+    "file": "baru_0006,sekarjagad.jpg",
+    "sha256": "236016c60b5d5c2a97df4a0d35c5ccb969045732099566b098fc67c2c1b27060"
+  },
+  {
+    "motif": "Truntum",
+    "file": "baru_0029,truntum.jpg",
+    "sha256": "94eed1b8854f86bf94bb37e5c09aa877bd761a0c0cf9f5fb96585ddb9ff67778"
+  }
+]
