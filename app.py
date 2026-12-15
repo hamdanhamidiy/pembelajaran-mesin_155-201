@@ -101,6 +101,21 @@ def appearance():
     .st-key-inputs,.st-key-photo,.st-key-outcome,.st-key-evaluation {
        background:#fff;border:1px solid #e2e2da;border-radius:17px;padding:21px;
        box-shadow:0 4px 12px #192e4205}
+    .st-key-inputs,.st-key-photo {background:#e2ecf3;border-color:#c5d6e2}
+    .st-key-inputs [data-testid="stFileUploaderDropzone"],
+    .st-key-inputs [data-baseweb="select"]>div {background:#f2f7fa;border-color:#b5c9d8}
+    .st-key-photo .photo {background:#c7dae8;color:#173652}
+    .st-key-photo .tag {background:#c1d6e6;color:#183a53}
+    .st-key-inputs .muted,.st-key-photo .muted {color:#41586b}
+    .st-key-outcome {background:linear-gradient(145deg,#1c405f,#112b44);border-color:#193852}
+    .st-key-outcome .section,.st-key-outcome .winner {color:#fff8ed}
+    .st-key-outcome .muted,.st-key-outcome [data-testid="stCaptionContainer"] p {color:#c7d9e8}
+    .st-key-outcome .tag {background:#355774;color:#f2f7fa}
+    .st-key-outcome .row {color:#e0ebf5}
+    .st-key-outcome .first {color:#ffd29e}
+    .st-key-outcome .track {background:#395871}
+    .st-key-outcome .track i {background:#9ec6e5}
+    .st-key-outcome .first+.track i {background:#efb473}
     .st-key-gallery [data-testid="stHorizontalBlock"] {gap:7px;flex-wrap:nowrap!important}
     .st-key-gallery [data-testid="stColumn"] {min-width:0!important;flex:1 1 0!important}
     .st-key-gallery button {width:100%;border-radius:10px;padding:2px;min-height:0;
@@ -233,7 +248,7 @@ def studio():
     with result, st.container(key='outcome'):
         html(f'<div class="meta"><span class="section">Prediksi motif</span><span class="tag">{scenario}</span></div>')
         if image is None:
-            st.caption('Hasil klasifikasi akan muncul setelah foto diunggah.')
+            html('<div class="muted">Hasil klasifikasi akan muncul setelah foto diunggah.</div>')
         else:
             show_result(checkpoint(scenario), altered, image, label, operation)
 
